@@ -26,7 +26,7 @@ Keep all your work-related files (from paper drafts, code and data to paper revi
 
 * For research projects (code) and research papers (LaTex), we use **GitHub**. My GitHub user name is `raquel-github`.
 
-* For notes and preliminary drafts in LaTeX, you may want to use [Overleaf](https://www.overleaf.com/) as editor and/or as a way to share your draft with collaborators. However, once a writing project becomes a _serious draft_ with a target submission deadline, we use **GitHub** to synchronise the writing. This has several advantages over Overleaf: for example, it allows each of your co-authors to use their favourite LaTeX editor.  
+* For notes and preliminary drafts in LaTeX, you may want to use [Overleaf](https://www.overleaf.com/) to share your draft with collaborators. However, once a writing project becomes a _serious draft_ with a target submission deadline and substantial writing by different authors, we use **GitHub** to synchronise the writing. This has several advantages over Overleaf: for example, it allows each of your co-authors to use their favourite LaTeX editor.  
 
 ### GPU Access
 
