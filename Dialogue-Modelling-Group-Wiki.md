@@ -30,7 +30,7 @@ Keep all your work-related files (from paper drafts, code and data to paper revi
 
 ### GPU access
 
-* Our main source of GPU computing facilities is the [Lisa Cluster](https://userinfo.surfsara.nl/systems/lisa) (the Dutch national compute cluster) at SurfSara. You will need to request an account. Here is a [crush course](https://surfdrive.surf.nl/files/index.php/s/hQPzctVGHQVWGgf) on how to use the GPU cluster (contact one of the authors if anything seems out of date).
+* Our main source of GPU computing facilities is the [Lisa Cluster](https://userinfo.surfsara.nl/systems/lisa) (the Dutch national compute cluster) at SURFsara. You will need to request an account. Here is a [crush course](https://surfdrive.surf.nl/files/index.php/s/hQPzctVGHQVWGgf) on how to use the GPU cluster (contact one of the authors if anything seems out of date).
 
 * Occasionally, we may also use commercial cloud platforms such as Amazon Web Services (AWS).
 
@@ -39,9 +39,9 @@ Keep all your work-related files (from paper drafts, code and data to paper revi
 
 * Typically there should be budget for attending **conferences in person** whenever you have a paper accepted as first author. Occasionally it may be possible to attend an on-site conference even if you are a co-author or are not presenting any paper. This all depends on where the funding is coming from, so always ask me before making any commitments.
 
-* Attending **online conferences** is usually affordable, particularly for PhD students, and you are encouraged to attend even if you don't have a paper accepted. 
+* Attending **online conferences** is usually affordable, particularly for PhD students, and you are encouraged to attend even if you don't have a paper accepted. Please let me know before registering. 
 
-* What **expenses** to claim for travel? There are two basic principles: (a) you should neither gain nor lose money due to work-related travel and (b) you should neither waste public funds nor feel obliged to accept great personal discomfort when travelling. Thus: make arrangements early, try to book reasonably priced accommodation, feel free to combine travel with holidays and pay the difference yourself, take taxis only when there really is no alternative, claim meals only in as far as you feel forced to go beyond your everyday expenses. Booking the (usually expensive) conference dinner is ok and recommended (unless it really is outrageously expensive!). 
+* What **expenses** to claim for travel? There are two basic principles: (a) you should neither gain nor lose money due to work-related travel and (b) you should neither waste public funds nor feel obliged to accept great personal discomfort when travelling. Thus: make arrangements early, try to book reasonably priced accommodation, feel free to combine travel with holidays and pay the difference yourself, claim meals only in as far as you feel forced to go beyond your everyday expenses. Booking the (usually expensive) conference dinner is ok and recommended (unless it really is outrageously expensive!). 
 
 * I suggest that you **avoid flying** when there are reasonable alternatives, even if they are more expensive.
 
