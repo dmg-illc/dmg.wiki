@@ -28,7 +28,7 @@ Keep all your work-related files (from paper drafts, code and data to paper revi
 
 * For notes and preliminary drafts in LaTeX, you may want to use [Overleaf](https://www.overleaf.com/) as editor and/or as a way to share your draft with collaborators. However, once a writing project becomes a _serious draft_ with a target submission deadline, we use **GitHub** to synchronise the writing. This has several advantages over Overleaf: for example, it allows each of your co-authors to use their favourite LaTeX editor.  
 
-### GPU access
+### GPU Access
 
 * Our main source of GPU computing facilities is the [Lisa Cluster](https://userinfo.surfsara.nl/systems/lisa) (the Dutch national compute cluster) at SURFsara. You will need to request an account. Here is a [crush course](https://surfdrive.surf.nl/files/index.php/s/hQPzctVGHQVWGgf) on how to use the GPU cluster (contact one of the authors if anything seems out of date).
 
