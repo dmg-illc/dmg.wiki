@@ -1,38 +1,38 @@
 # Welcome to the DMG wiki!
 
-## [under construction]
-
-
-Within the ILLC, the DMG belongs to the _Natural Language Processing & Digital Humanities_ [research unit](https://www.illc.uva.nl/Research/Research-Units/Research-Units/). 
-
+Here is a miscellaneous list of practical information for group members, new and old. Please let me know in case you have suggestions for additions or notice out-of-date information or broken links.
 
 ### Staying Connected
 
-* The DMG Slack workspace
-* DMG meetings: we coordinate these via Slack, and keep a dynamic agenda (where you should contribute) here: 
-* Subscribe to the CLS mailing list and calendar
-* Conference deadlines
-
-### Paper Writing
-
-Acknowledgements
+* The [DMG Slack workspace](dmg-illc.slack.com)
+* The [ILLC Slack workspace](illc.slack.com) (subscribe at least to the channels `#laco` and `#coding-peer-support`)
+* DMG meetings: we coordinate these via the DMG Slack, and keep a dynamic agenda (where you should contribute) in [this document](https://docs.google.com/document/d/1lyuqxVD6ex_wb_SsWoFiwVnL21GjaOSaCsqDsygBZtQ/edit?usp=sharing) 
+* Subscribe to the [CLS](http://projects.illc.uva.nl/LaCo/CLS/) mailing list and calendar
+* The CLS and other meetings (such as NLPitch) tend to be on Tuesdays afternoon. Please do your best to be available by keeping that slot free from teaching or other regular activities
 
 
 ### Data Management
 
-Keep all your work-related files (from paper drafts, code and data to paper reviews, teaching materials, and admin documents) in a safe place, not just on your local harddrive. Make sure your output gets archived and is as widely available as possible.
+Keep all your work-related files (from paper drafts, code and data to paper reviews, teaching materials, and admin documents) in a safe place, not just on your local hard drive. 
 
 * Get an account for [SURFdrive](https://www.surfdrive.nl/en) (**cloud storage service** for Dutch education and research).
 * We often use shared documents on **Google Drive** to share project notes. This is very practical, but keep in mind it is not safe (Google has access to all the data you have on their servers and is not obliged to help you if something goes wrong), so it is best to keep sensitive data (e.g., about students or job applicants) only on servers we can control (e.g., SURFdrive).
-* For research projects and research papers that will end up submitted, we use **GitHub**. My GitHub user name is `raquel-github` (silly, I know).
 
-* You need to have a **personal academic website**, even if you have just started your PhD. You can host your personal website at the UvA (server: `staff.fnwi.uva.nl`) or use a third-party service such as [GitHub](https://github.com/). On your website, if a paper has been published (at a conference or journal), then make this clear by providing a link to the publication (e.g., on the [ACL anthology](https://aclanthology.org)) rather than to a pre-print version in arXiv. 
+* You need to have a **personal academic website**, even if you have just started your PhD. You can host your personal website at the UvA (server: `staff.fnwi.uva.nl`) or use a third-party service such as [GitHub](https://github.com/). Use your website to make your research output as widely available as possible. If one of your papers has been published (at a conference or journal), then make this clear by providing a link to the actual publication (e.g., on the [ACL anthology](https://aclanthology.org)) rather than to a pre-print version in arXiv. 
 
 * Consider using **Zenodo** ([DREAM](https://zenodo.org/communities/dream/) / [ILLC](https://zenodo.org/communities/illc/)) to archive data and code (generates a DOI, useful to publish datasets and models).
 
 * [UvA Pure](https://pure.uva.nl/admin): Register your research output at least once a year (when prompted by the ILLC Office).
 
+* For research projects (code) and research papers (LaTex), we use **GitHub**. My GitHub user name is `raquel-github`.
+
+* For notes and preliminary drafts in LaTeX, you may want to use [Overleaf](https://www.overleaf.com/) as editor and/or as a way to share your draft with collaborators. However, once a writing project becomes a _serious draft_ with a target submission deadline, we use **GitHub** to synchronise the writing. This has several advantages over Overleaf: for example, it allows each of your co-authors to use their favourite LaTeX editor.  
+
 ### GPU access
+
+* Our main source of GPU computing facilities is the [Lisa Cluster](https://userinfo.surfsara.nl/systems/lisa) (the Dutch national compute cluster) at SurfSara. You will need to request an account. Here is a [crush course](https://surfdrive.surf.nl/files/index.php/s/hQPzctVGHQVWGgf) on how to use the GPU cluster (contact one of the authors if anything seems out of date).
+
+* Occasionally, we may also use commercial cloud platforms such as Amazon Web Services (AWS).
 
 
 ### Travel and Conference Attendance
