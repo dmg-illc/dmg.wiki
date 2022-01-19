@@ -4,7 +4,9 @@ Here is a miscellaneous list of practical information for group members, new and
 
 ### Staying Connected
 
+* The [DMG Website](https://dmg-illc.github.io/dmg/)
 * The [DMG Slack workspace](dmg-illc.slack.com)
+* The DMG calendar: a Google calendar for core group members (ask to be added); we only include meetings and events that involve at least two core group members
 * The [ILLC Slack workspace](illc.slack.com) (subscribe at least to the channels `#laco` and `#coding-peer-support`)
 * DMG meetings: we coordinate these via the DMG Slack, and keep a dynamic agenda (where you should contribute) in [this document](https://docs.google.com/document/d/1lyuqxVD6ex_wb_SsWoFiwVnL21GjaOSaCsqDsygBZtQ/edit?usp=sharing) 
 * Subscribe to the [CLS](http://projects.illc.uva.nl/LaCo/CLS/) mailing list and calendar
