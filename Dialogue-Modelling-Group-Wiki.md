@@ -4,13 +4,13 @@ Here is a miscellaneous list of practical information for group members, new and
 
 ### Staying Connected
 
-* The [DMG Website](https://dmg-illc.github.io/dmg/)
-* The [DMG Slack workspace](dmg-illc.slack.com)
-* The DMG calendar: a Google calendar for core group members (ask to be added); we only include meetings and events that involve at least two core group members
-* DMG meetings: we coordinate these via the DMG Slack, and keep a dynamic agenda (where you should contribute - the link is in the agenda document is in the description of the Slack channel `#dmg-meetings`)
-* The [ILLC Slack workspace](illc.slack.com) (subscribe at least to the channels `#laco` and `#coding-peer-support`)
-* Subscribe to the [CLS](http://projects.illc.uva.nl/LaCo/CLS/) mailing list and calendar
-* The CLS and other meetings (such as NLPitch) tend to be on Tuesdays afternoon. Please do your best to be available by keeping that slot free from teaching or other regular activities
+* The [DMG Website](https://dmg-illc.github.io/dmg/).
+* The [DMG Slack workspace](dmg-illc.slack.com).
+* The DMG calendar: a Google calendar for core group members (ask to be added); we only include meetings and events that involve at least two core group members.
+* DMG meetings: we coordinate these via the DMG Slack, and keep a dynamic agenda (where you should contribute - the link is in the agenda document is in the description of the Slack channel `#dmg-meetings`).
+* The [ILLC Slack workspace](illc.slack.com) (subscribe at least to the channels `#laco` and `#coding-peer-support`).
+* Subscribe to the [CLS](http://projects.illc.uva.nl/LaCo/CLS/) mailing list and calendar.
+* The CLS and other meetings (such as NLPitch) tend to be on Tuesdays afternoon. Please do your best to be available by keeping that slot free from teaching or other regular activities.
 
 
 ### Data Management
