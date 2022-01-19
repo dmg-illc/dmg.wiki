@@ -32,7 +32,7 @@ Keep all your work-related files (from paper drafts, code and data to paper revi
 
 ### GPU Access
 
-* Our main source of GPU computing facilities is the [Lisa Cluster](https://userinfo.surfsara.nl/systems/lisa) (the Dutch national compute cluster) at SURFsara. You will need to request an account. Here is a [crush course](https://surfdrive.surf.nl/files/index.php/s/hQPzctVGHQVWGgf) on how to use the GPU cluster (contact one of the authors if anything seems out of date).
+* Our main source of GPU computing facilities is the [Lisa Cluster](https://userinfo.surfsara.nl/systems/lisa) (the Dutch national compute cluster) at SURFsara. You will need to request an account. Here is a [crash course](https://surfdrive.surf.nl/files/index.php/s/hQPzctVGHQVWGgf) on how to use the GPU cluster (contact one of the authors if anything seems out of date).
 
 * Occasionally, we may also use commercial cloud platforms such as Amazon Web Services (AWS).
 
