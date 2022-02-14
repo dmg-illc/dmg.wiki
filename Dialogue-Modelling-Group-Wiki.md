@@ -1,1 +1,1 @@
-# Welcome to the dmg wiki!
+## Welcome to the DMG wiki!
